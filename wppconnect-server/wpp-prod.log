@@ -1,0 +1,932 @@
+
+> @wppconnect/server@2.8.6 start
+> node ./dist/server.js
+
+[32minfo[39m: 2025-08-22T11:18:19.028Z Server is running on port: 21465
+[32minfo[39m: 2025-08-22T11:18:19.030Z [31m Visit http://localhost:21465/api-docs for Swagger docs
+[32minfo[39m: 2025-08-22T11:18:19.030Z WPPConnect-Server version: 2.8.6
+[32minfo[39m:     
+   _       ______  ____  ______                            __ 
+  | |     / / __ \/ __ \/ ____/___  ____  ____  ___  _____/ /_
+  | | /| / / /_/ / /_/ / /   / __ \/ __ \/ __ \/ _ \/ ___/ __/
+  | |/ |/ / ____/ ____/ /___/ /_/ / / / / / / /  __/ /__/ /_  
+  |__/|__/_/   /_/    \____/\____/_/ /_/_/ /_/\___/\___/\__/
+[32minfo[39m:     Checking for updates
+[32minfo[39m:     You're up to date
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Using browser folder './userDataDir/NERDWHATS_AMERICA'
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Initializing browser...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] checking headless...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] headless option is active, browser hidden
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Initializing...
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Loading WhatsApp WEB
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page loaded
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Injecting wapi.js
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] WhatsApp WEB loaded
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting page load
+[32minfo[39m:     [NERDWHATS_AMERICA:session] Session Unpaired
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] wapi.js injected
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAnyMessage function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAck function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessageEdit function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStateChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStreamChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onIncomingCall function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onLiveLocation function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onReactionMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPollResponse function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄ ██▄█▀▀▀▀ ▄▀▄█ ▄▄▀  ▄▄▀█▀▀▄█▀█▄█▄ ▀▀ ▄ ██ ▄▄▄▄▄ █
+█ █   █ █ ██▄ ██▄█ ▀▄▄▄▄▀▀ █▄▄ ██▄▀█▀  ▀▄█▄▀ █▀▄ ██ █   █ █
+█ █▄▄▄█ █▄█ ██ █▀▀   ▀▄▄ █▀ ▄▄▄  █ ██  ▄ ▀ ▀▀ ▄▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀ █ ▀▄█▄█▄▀▄▀ ▀▄█ █▄█ ▀ ▀ █ █ ▀ █▄█▄█▄█ █▄▄▄▄▄▄▄█
+█▄  ▄█▀▄█▄█▄  █▀▄█▄▀ █  ▀ █ ▄    █ ▄▀█ █▀▄  █▀▀█▀  █▀▄▄ ▀ █
+█ ▄ ▄  ▄ ▀█ ▄▀ ▀▀▄ ██ ▄▄██▄▄██▀▀▀▄▀ ▀ ▀▄ ▄ ███▄ ▀▄▀█▄█ ▄▄▄█
+█ ▄██▀█▄ █ ▄▄▄▄ ▀██▄  █▄▄█ ▀▀▀█▀ █▀█▄▄▀ ▄▀▄▄▄▀▀▄██  ▀█▀ ▀▀█
+██▄█▄  ▄▄▀ █▄  ▀██▄ █ ██ █ ▄ ▄▀▀▄█▄▄▀▄▄███▀ ▄█▄▄█▀▀▄ ▄  ▀▀█
+█▀█ ▀▀▄▄ ▄▀▀ █▀ ▀▀ ▀ █▀██▄ ▄▄▄ ▄  ▄ ▀▀▀█ ▀▀▄ ▄▀▀ ▄▀▄▄▀█▄ ▄█
+█▄▄  ▄ ▄▀██▀█ ▀▀▀█ █▄▄▀██▀  █ ▀▄ █▀▄  ▄ █▀█▄▄▄▀▀  ▀▄ ▄▄█ ██
+█▄ ▀█▀█▄▀▄▀▀██ ██ ▄▀██  ▀█  ▄ █▀▄███ █▀▄▄   █▀█▄▄  ▄ ▄█▄ ▀█
+█▄▄ █  ▄▀█ ▄▀▀ █▀▄▀  ▄    █▀ ██▄▀▄▀▄▄▀▀▄▄ █▀ ▄█ ▀▄█▀▀█▀██ █
+█▄▄█▄ ▄▄▄▀█▄ ██  █  █  ▀██▀▀▄▀██▄▄▄█▄ ▀ ██▄▄ ▀▀▄▄█▄  ▀▀█ ▄█
+█ █▄█ ▄▄▄ ▄▀▄█ ▀▄▄▄▄▀▀█▄ ▀▀ ▄▄▄ ▀ ▄█▀▀ ▀▄▄ ▄▀ ▄▄█ ▄▄▄ ▀▀ ██
+███   █▄█ ▄▀█▄ ▀▀▀█▄▀█▀▀ ▄█ █▄█ █ ▀ █▀ █ ▀ ▄▄ ▄▀  █▄█ ▄ █▀█
+█▀█ ▀▄▄▄▄  ▀▄█▀▄█▄  ▀▄▀▀▄▄█▄▄ ▄▄▀▄▀▀▄▄▄▄  ▄▄██▀▄▄▄ ▄▄▄███▀█
+█ █▄█▀▄▄█▀▀▀████ █ ▀▄▄ ▄▀▀▄ ▄▄▀▀██ ▄ █▀█▄▄▀ ▀███▀▄█▀█▄▀▄▄ █
+█▀█▄█▄█▄▄ █▀▀▄▀▀ █▄ ██▄█ █ ███ █▄▀█ ▀▀▀ █▄▄▄██▄▀▀  ▄█▄ █ ▄█
+█▀▄█   ▄▀▀▄█▀▀▀▄██▄▄▀███ ▄█ ██▄▀██▀█▀▄█▀▀▀▄▄▄▀█▄▀  ▄ ▄█▀█▄█
+█ ▄▄ █▄▄▀▄▀▀ ▀█▀ ▄     ▄▄▀█▀ ▄▄▀ ▄▀▄█▄▀▄▄▀███▀▄█ █ ▀▄▀█▀█▄█
+█▄█   ▄▄▄██▀ ▄█▄▄ ██ █ █▀█▀ ▀ ▄▄█▄█▀▀▀▄▄█▀ █▄  ▀▄▀█▄  ▀▄█▄█
+█▀  ██ ▄ ▄▄▄ ▄▀██▀█▄▄▀█ █ ██▄▀▄ █▀▄█▄▀▀ ▀▀▀█▀█▄▀█ ▄▀▀▄█▄ ██
+█▀▀▀  ▄▄█▄▄▄▄█████▀▀ ▄ █ ▀▄▀▄▄ ████▄▄▀▄▄ ▄▀▀▄▀▄▄█▀▄▄▄█▀▀ ▄█
+█ ▀ ▀▀▄▄  ▄▀ █▀▄▄  ▀▀▀██▄█  █▄▀▀▀▄▀█▄▀▀█▄█▀ ▀▀▀▀█▀▄ ▄█ ▄  █
+███████▄█▀▀▀█▀▀  █▄▄▀▀▀█▄▄▄ ▄▄▄ ▄▀ █▄▄▀ █▀ █▄█▀▄▀ ▄▄▄ ▀▄ ██
+█ ▄▄▄▄▄ ██ ▀█▀▄▀ ▄█ ▄▄▄▄  ▄ █▄█ ▄▄ █▄▄ █▀ ▄▄▀▀▀▀▀ █▄█ ▀ ███
+█ █   █ █▀█▄ ▄ █▀██▀ ▄▄▀ ▀▄ ▄▄  ▄  ▀▀▀███▀▀█ ▄ ▀█    ▄▄▀ ▄█
+█ █▄▄▄█ █ ▀ ▄▄▀   ▄▀▄▀▄▄█▀▀▀▀██▀█ ▀ ▀▀▄ ██▄  █▄▀▄▄▀ ▀██▄█▀█
+█▄▄▄▄▄▄▄█▄█▄██████▄███▄▄████▄▄███▄██▄███▄▄████▄█▄███▄██████
+ {"code":"2@dMzEnaLO0cU9DtVhEnPt/oerO6+h3keVPKJ036OEhWiWQ7TN0I7BRF+8L6SQM5ODxcKzfIs4o8xhwdVWfilDwFo2iuP29BMgWww=,xLvLP8zZ3VUdpUmqufEJn+ylJXccFQ6X7SlbGpSvJTg=,c9J3pT7QITyZ3CH6pvYxvaApK3GRWxgnCd1LUakm4xQ=,MOmOi5Nsc+Y1yl8OhD/5lyb3UKsmJgIxlD4L0BEaoco=,0"}
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking is logged...
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Auto close configured to 60s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:18:29.848Z notLogged
+
+
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 50s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 40s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 30s
+[31merror[39m: 2025-08-22T11:19:00.565Z req.client.sendText is not a function - TypeError: req.client.sendText is not a function
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:100:37)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[31merror[39m:    Unhandled Rejection: Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:794:10)
+    at ServerResponse.send (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:174:12)
+    at ServerResponse.json (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:278:15)
+    at returnError (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:33:83)
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:107:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 20s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 10s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 5s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 4s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 3s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 2s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 1s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 2)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀▄█▀ ▄███▄███ ▄  ▄█▄   ▀▀▀▀▄▀▀▀ ▀▄▄█▀▄▄ ██ ▄▄▄▄▄ █
+█ █   █ █▀▄▄▄▀▄█▄█  ▄▄██▀▀▀███ ▄▀▄ ▄▀ ▀▀█▄▄ ▀█ ▄ ██ █   █ █
+█ █▄▄▄█ █▀  █▀▄▄▄█▀█▄ ▀ ▀ █ ▄▄▄ ▀ █▀▄ ▄██ ▀▄ ▄▀▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█ ▀ ▀ ▀▄▀ ▀ █ █ █ █▄█ ▀▄█ ▀▄█▄█ ▀ █ ▀▄▀▄█▄▄▄▄▄▄▄█
+█▄  ▄▄█▄  ██  ▄▀█▄▄ ▀█▀▀▀▀▄▄▄   ▀█▀█▀▄▀█ █ ▀▄▀ ▄▄▀ █▄▀▄▀ ▀█
+██ ▀▀█ ▄▄██▄▀▄▄ ▄ ▀ ▀▀▀ ▄ ▄█▄▀ ▄██▄▄ ██▀█ ▀▄▀▄▀▄▄ ▄█▄█▀▀ ██
+█▄▄██▀▀▄█▄ █  ▄▄██▀  ▄▀▄ ▀ ▄▀▀▀█ ▀█▄  ▀▄ ▀▀▀▄█ █   ▄█▀▀ ▀██
+█▄▄▀ ▀ ▄█ ▀▄▄▀▀▀▄▄ ▄▄ █▄ ▄▀▄ ▄▀▄███ █▀▄  ▄▄████▄▄  ▄ █   ▀█
+█▄▄▀▀██▄▄█▄█▀ █▀▄█▄ ▀█▀▀▄▀▄█▀  ▀▄▀▀▄ ▄ █▀█▀▀▄█▀▄▀▀██▀██  ██
+█▄ ▀▄ ▄▄▀▀▀▀▀▄▀█▀█▄▀▄▀███▄ ▄▀ █ ▄██▄▀▄▄█   ▀█▄█ ▄▄█▄▄▄ ▀ ▀█
+█  ▀▄▄▀▄ ▄  █ ▀█▄▀▄ ▄█▀▀▀▄▀ █▀█ ▄▀▄▄   ▄█▀ ▀ ▀▄█▄▀▀▄▀███▀▀█
+█▀ ▀ ▄█▄▀▄ ██ █▄▄  █▄██▄▀█▀ █▀▄▀▄█▄ ████▀▄▄▄▄█ ▄ ▀█▀▄▀  ▀▀█
+█ ▄▀ ▀▄▄█▄▄ ▄▀██▄█▄▄█▄▄▀▀▀█▀ ▀▀▀▄  █ ▄▀▄▀█   ██▄▀▀ ██▀█▀  █
+█▀▄▄▄ ▄▄▄ █▀█ ▀▀██▄█ ▀▄█  ▀ ▄▄▄   ▀▄▀ ████ ▀  ▀██ ▄▄▄ ▀ ▀██
+█ ▀█▄ █▄█ █ ▄▀█▄▄█▄▀█▄▄█▀▀█ █▄█ ▀▀▄▄▄▄ ███ ▀ ▀██▀ █▄█ ▀▄▀ █
+█▄▄▄ ▄▄▄▄ ▄▀ ▀▀ ▀▄ ▀▀ ▄▄  ▄     ▀ █ ▄ ▀▄▄ ▄▀▀▀▄▄  ▄  ▄█ ███
+█▄ ▄▀ ▄▄▄▄  █▄▄█▀▄▄ ▄▄▀▀▄▀█ █▄▀ ▄█▀█▄▄▀▄ █▀▀ ▀▄▄▀▀▄▀▄█ ██ █
+█  █▀ ▄▄ ▄ █ ▀█  ▀██▀▄▀▀ █▄▄▀ ▀ ▄  ▄ ▄▄  ▄█▀ █ ▄▀█▄█ ▀▀  ██
+██▀▀▄ ▄▄▀█ ███▀ ▀█  ▀▀▀█▄ █▄▀██▀▄▀██▄▄████  ▄▀▀▄█▄  ▄▄▀█▄▀█
+█▀█▄▀▄▄▄ ▄▀ ▀█▀█▀█ ▀▀ ▀█▄ ▄▀▀█▄▄▀▄ ██▄ ▄█▀█▄▄▀█▄ ▄▀▀█ █ ▄▄█
+█▀▀▀█▄ ▄ ▄█▀▀ ▀▄▀▄▄ ▄▄█▀  █▀▄▄█▀▀█ █ ▄ █ █▀  ▀███▄ ██▄ ▀▀██
+██ ▄▀ ▀▄  █▀▄██▄▀▀▀ ▄█▀ ▀▄█▀ ▀ ▄██▄█ ██ █▀▀▀▀▀ ▀█▄▄██▄▀▀ ▀█
+█  ▀▀██▄▄ ▄█▄▄█▄▄▄▀ ▀▄▀▄  █▄██ ▄▄█▄▄▄ ▀▄▀█  █▀▄▄▀ ▄▄█▄▀▀▀▄█
+█ ▀ ▀▀▄▄▀ ▀█▀ ██▀▄▄▀█ ███ ▄    ▄███▀█ ▀▄██▄▄▀    ▀ █▀ ▀▀▄▀█
+███████▄█ █▀▀█▀▄██ ▄▄▄▀▀▀▀▄ ▄▄▄ ▄█▄█▄▄▀▄██▀▀▀▀▀▄▀ ▄▄▄ █▀▄██
+█ ▄▄▄▄▄ █▄▀ █ █▀▀▄█▀▀▀██▄ █ █▄█ █ ▀▄▀▄ ▄▄ █▄▀   ▄ █▄█ ▀▀▄██
+█ █   █ █   ▀▀▄▄▄▀▄▄▄█▀█▀▄     ▄▄▀██ ▄▀▄▀▀  ████▄▄▄  ▄█▄███
+█ █▄▄▄█ █ █ ▄██ ▄  █▄█ ▄▀█▀███▀████ ██▄▄ █ ▄▀  ▀  ▀▄▀█▀ ███
+█▄▄▄▄▄▄▄█▄█▄██▄█▄▄▄▄▄████▄▄█▄▄█▄▄▄▄▄▄▄▄████▄▄██▄▄▄▄██▄█▄▄██
+ {"code":"2@FlHCREK31P1jh6WGNwuRuOozqjkryqGrvRjfNoHikzq94qo89miel69L7MLsX1APEcUL6kssYlZHa76k+7xHjrjIX8H9VvrFCCo=,xLvLP8zZ3VUdpUmqufEJn+ylJXccFQ6X7SlbGpSvJTg=,c9J3pT7QITyZ3CH6pvYxvaApK3GRWxgnCd1LUakm4xQ=,MOmOi5Nsc+Y1yl8OhD/5lyb3UKsmJgIxlD4L0BEaoco=,0"}
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 0s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Closing the page
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page Closed
+[32minfo[39m: 2025-08-22T11:19:30.034Z browserClose
+
+
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking QRCode status...
+[33mwarn[39m:     [NERDWHATS_AMERICA:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:19:30.293Z qrReadError
+
+
+[31merror[39m:    [NERDWHATS_AMERICA:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:19:30.294Z Auto Close Called
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Using browser folder './userDataDir/NERDWHATS_AMERICA'
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Initializing browser...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] checking headless...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] headless option is active, browser hidden
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Initializing...
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Loading WhatsApp WEB
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page loaded
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Injecting wapi.js
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] WhatsApp WEB loaded
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting page load
+[32minfo[39m:     [NERDWHATS_AMERICA:session] Session Unpaired
+[31merror[39m: 2025-08-22T11:22:52.093Z req.client.sendText is not a function - TypeError: req.client.sendText is not a function
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:100:37)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[31merror[39m:    Unhandled Rejection: Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:794:10)
+    at ServerResponse.send (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:174:12)
+    at ServerResponse.json (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:278:15)
+    at returnError (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:33:83)
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:107:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] wapi.js injected
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAnyMessage function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAck function
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking is logged...
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessageEdit function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Auto close configured to 60s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:22:59.234Z notLogged
+
+
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStateChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStreamChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onIncomingCall function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onLiveLocation function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onReactionMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPollResponse function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀█▄▀█▄  █ ▄ ▀█ ▄▄ ██ ▄ █ ▀█▄▀ ▀▀▀▄ ▄▀▄▄ ██ ▄▄▄▄▄ █
+█ █   █ █▀█  ▄▀▄▄▄ ▀▄█ █▀ ▀██▄▄ ▀▄▀█▀▀█▄█▄  ▀█ ▄ ██ █   █ █
+█ █▄▄▄█ █▀▄▀ ▀▀▀▄█ ▀▄   ▀ █ ▄▄▄ █▄▄▀▀▄▀▀█ ▄▄▀▄▀▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█ █▄▀▄▀▄▀ ▀ ▀ █ █ █▄█ ▀▄█ ▀▄█ ▀ █ █▄▀▄▀▄█▄▄▄▄▄▄▄█
+█     █▄▄ ▄██ ▄▀▄▄ ▄ ██▀▀ ▄▄▄▄  ▀█▀█▀▄▀████▀▄▀█▄▀▀ █▄▀▄▀▄▀█
+█ ████▀▄▄ █▀ ▀▄ ▀▀▀ ▀▀▀  ▀▀▄█  ▄▀▀▄▄▀ ██ █ ▀▀ ▄▄  █ ▄▀▀▀ ▀█
+█▄█ ▄ █▄▀▀▀▀█ ▄▄▄▄▀ █▄▀▄▀▀▄▀ ▀▀█▀█▄█ ▄ █▀▀▄▀██ ▄ ▀▀█▀█▀ █▀█
+█ █ █▄█▄█ ▄  █▀▄█▄ ▄▄   ██▀▄ █▀▄█▄ ▀ █▄▄▀▄ ▀▀ ▀▄▀▀██▀█   ▀█
+█▀█▄██▄▄▀▄▀█ █▄███▄▄▀█ ▀  ██▀  ▀▄█▀█▀  █▀▀▀ ▄▀▄▄▀▀▀▄█▀ ▄ ██
+█▀▀▄ ▄▄▄▀▄█ ▄ ▀███ ▄▄▄▄   ▀▄▀ █▀▀█▀ ▄ ▀█▀  ▀  ▄ ▄ ▄█ ▄▀▀▄██
+██ ▄ █▄▄▀▄ ▀▄▀▀█▄▀▄▄▄█▀▀▀▄▀▀ ▀ ▀▄███   ▄▄█  ▀█▄█▄▀ ▄██▀█ ▀█
+█▀▀█▀▄█▄▄█▄▄  ▀▄▄ ▄▄▄█▀█▀█▀  ▀█▄█▄▄▀▀▄▀█████▀█▄ ▄  ▀▀█▀▀▀▀█
+█▀█▀▄▀▀▄▀▄ ▄██  ▄█▄▄█▄▀▀▄▀██▀▀▀ ▄  █▄▄▀▄██   ▀▀█▀▀ █▀▀█   █
+█ ▀█▀ ▄▄▄ █▄▀▄▄▄▄█▄█ ▀▄█▄▄█ ▄▄▄   █▄█▀██ ▀    █▄  ▄▄▄ ▀  ▀█
+█ ▀▄█ █▄█ ▀█  ▄▄▄█▄▀▀▄▄█▀ ▀ █▄█  █▀▄▄ ▀█▀█▀▀▀██▄▄ █▄█ ▄▀█▄█
+█▀▀▀▄▄ ▄▄ ▄▄▄   █ ██  ▄  ▀▀▄▄▄▄ ▀ █  ▄█▄▀ ▄▀█  █▄▄   ▄ ▀▄██
+█▀█▀██▄▄▀▄▀  ▄▄█▀▄▄ ▀▄▀█ ▀█ ██▀ ██▀█▀ ▄▄██ ▀ ▀█▄█ █▄██▀ ▀ █
+█▄██▄▄▀▄▄▀ ▄ ▀▀▀█▄  ▄  ▄ ▄▄▄▀▄▀  ▀▄▄██ ▄▀ █▄▀█▄▀ █▄▀▀▀▀▀ ▀█
+█ █▄██▀▄    ▄█ ▄▀█▄ ▀▀▀█▄ ▄▀▀███ ▀▄▄  ▀███▀▀▄█ ██▄█▄▄▄  ▄▀█
+█▄▄ ▀▄▄▄█ ▀ ▀█▀▀▀██▀▀ █ ▄ █▄▀█▄  █ █▄    █▄ ██  ▄▄ █ █▄ ▄▄█
+█ ▀▄▀█▀▄  █  ▀ █▄█  ▄▄▀█▀ █▀▀▄▀█▀█ █▄▄▀█▀▀ ▀▄▀██▀▄█▄█▄▄▀█▀█
+██▄█  █▄ █▄▀█▄ ▄▄█▀  █▀  ██▀▄█▄ ▀▀▄█ ▄█ ▀▀▀▀▀▀█▄██▄█ █ ▀███
+█ █▀██▀▄ ▀ ▀█▀▀▄▄▄▀ █▄▀▄▀▀█▀▄█▀▀██▄▄█▄ ██▀  ██ ██  ████▄█ █
+█ ▀ ▀▀▄▄ ▄█ ▄ █▀▀█ ▀▀▀▀▄▄▀ ▄▄▄ ▄ █▄ ▄ ▀▄  ▀▄  █ ▄█ ▀▄▄ ▀▄██
+███████▄▄▀▄▀▄▄████▄ █▄█▀▀▀▀ ▄▄▄ ▄▀▄█▄▄ ▄██▄▀█▀▄██ ▄▄▄ ▄▄ ██
+█ ▄▄▄▄▄ █▄█▄▄█ ▀  ▄█▄▄▀█ ▄█ █▄█ ▀▀  ▀▀██  ▄▀▀▄█▀  █▄█ ▀  ██
+█ █   █ █ ▄▄▄▄▄█▄▀ ▄▄█▀▀▀▄▀ ▄▄ ▄▀▀██▄▄ █▀█  ▄██▄█▄▄▄ ▄  █▄█
+█ █▄▄▄█ █ ▀  ▀█▀▄ █▄▄█ ▀▀█ ▀█▀▀█▄██ █ █  ▄█  █ ▄▄▄ █▀▀▄▀███
+█▄▄▄▄▄▄▄█▄▄███▄▄█▄▄▄▄████▄▄█▄██▄▄▄▄▄▄▄██████▄███▄▄██▄▄▄█▄██
+ {"code":"2@sJITsXFXVv7D4PQ6G6uHae/qpibUaLdG6g7xRojCSR2PAmmuRz+Ls+cGWjMJW5X9WtUSKVRCmuxWebcLZ3nyDsO9mnIqC7JI53I=,bT0JCKFFmzMj3gJl+hDl/k/weNqoGjDhGnfXPuHHaFA=,l/l985ejQKlnH7Dqf4OT9FIt9y4XIt2/RCGOI7JtoBU=,UvhRtDImiH+snE70kBXVlqcm9qROZB9SbFAQhFLhFJs=,0"}
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 50s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 40s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 30s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 20s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 10s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 5s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 4s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 3s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 2s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 1s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 0s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Closing the page
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking QRCode status...
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page Closed
+[32minfo[39m: 2025-08-22T11:23:59.475Z browserClose
+
+
+[33mwarn[39m:     [NERDWHATS_AMERICA:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:23:59.591Z qrReadError
+
+
+[31merror[39m:    [NERDWHATS_AMERICA:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:23:59.592Z Auto Close Called
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Using browser folder './userDataDir/NERDWHATS_AMERICA'
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Initializing browser...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] checking headless...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] headless option is active, browser hidden
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Initializing...
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Loading WhatsApp WEB
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page loaded
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Injecting wapi.js
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] WhatsApp WEB loaded
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting page load
+[32minfo[39m:     [NERDWHATS_AMERICA:session] Session Unpaired
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] wapi.js injected
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAnyMessage function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAck function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄ ▄ █ ▀█▀ ▄▄▀ ▄ ▄▀█▀▀  ▄ █▀ ▄▀█▄▀█ ▀  ▄ ██ ▄▄▄▄▄ █
+█ █   █ █ ▄ ▄▀ ▄▄▄▀ ▄▄██▀▀ █▄█ ▄ ██ ▀▀███▄▀▄ ▄▀▄ ██ █   █ █
+█ █▄▄▄█ █▄▄█  ▄█▀▀▄█ ▀   █▀ ▄▄▄  ▄▀█ ▄ ▄ ▀ ▀▄▀▄▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄█▄█ █▄█▄█▄▀▄▀▄▀▄█ █▄█ ▀ ▀ █ ▀ ▀ ▀ █ ▀▄█ █▄▄▄▄▄▄▄█
+█▄▄▄▄██▄▀▄▀▀█▄ ▀█▄ ▀▀█▄▄▄ ▀  ▄   █ ▄▀█ █▀▄▀ ██▄▄ ▀ █▀▄▄ ▀▄█
+█▄   ▄ ▄▄    ▀ ▀▀  ██ ▄▄  ▄▄▄   ▀ ▀ ▀█▀▄█▀█▄▀█▄▀██   █ ▄  █
+█ ▄█▄▀█▄▀ █ ▀█▄  ▄█▄  █▄▄█▄ ███▀▄▀▀█    ██▄▄ █▀▄ █ ▀ █▀▄▄ █
+██ ▄  ▄▄ ▄▄▀█▄▄▄███▀▀██▀▄ ▀▄ ▄▀█▀█▄ ▀▀ ██▀▄▄▀ ██▀██▀ ▀ ▀▀██
+█ ▄▄▀▀▀▄ ▄▀██▀█   ██ █▀█▀▄ ▄▄▄▀▄ ▄▄ ▀█▄▄██▄█▀  ▀ ▄██▄█▄ ▀▄█
+██▀▀▀▄ ▄▀  ▄ █▀▀▀▄▄█▀  ▀ █▀▀█ █▄ ▄█ ▀ ▄ ▀▀▄██▄▀▀▀ █▀███▄ ██
+█   ▄  ▄█ ▀ ▄  ██ ▄███▄▄▀█  ▄▄ ▀▀▀▄▄▄█▀▄█▄▀▀▀▀█▄▄ ▀▄ ▄█ ▀▀█
+█▄▄█▀ █▄█▄  ▄▄ █▀▄█▀ ▄▀█  █▀▄█▄  ▄ ▄▀▀▀ ▀█▀██▄█▄██▀█▄█ ▄█ █
+█▄█▄▀▀▀▄▄ ▄▀▀ ▀██▄  █ ▀▀█▄███▀██▄▄▄█  █ ▀█▄▄▄▀▀█▄█  ▀▀▀█▄ █
+█▀▄ ▄ ▄▄▄ ▀▀   ▀▀ ▄▄▀▀█▄▀ ▄ ▄▄▄ █▄ ▀▀█▀ █ █ ▄█▀▀  ▄▄▄ ▀▀▀██
+█ ▄▄▀ █▄█ ▄█▄▀▄▄ ▀█▄ █▀▀█▄▀ █▄█   ▀ █▀▀▄ ▀ █ ▄ ▀▀ █▄█ ▄▀█▀█
+█▄▀█▀▄ ▄  █ ▀▄▀▄█▄▀█  ▄▀▄█▄▄ ▄ ▄█ ▀ █ ▄ ▄▀▀▀█▄ ▄█   ▄▄▄█▀▀█
+███▄█▄ ▄██ ▀▄▄ ▄▄▄▄▀▀█ ▄  ▄▀█▄▀▀██ ▄▄█ █ ▄▀▀▀▀▄█▀▀█▀█▄▀ ▀▀█
+██ ▄▀▄▄▄  █ ▀▄▀  ▄█▄▄▄██▄▀▄▀▄▀ █▄ █ ▄ ▀▀▄▄▄ ▀▄▀▀▀▀  █ █▄▄▄█
+█ ▄▄  █▄██▀▀▀██▀███ ▀█▀▀ ▄▄▄██▄ ▄▀ ▄▄   █▀██ ▀ █▀▄ █▀█▄█▄▄█
+█ █▀▀▄ ▄▀▀▀▀  ▀▄ ▄▄▄  █▄▄▀▄  ▄ █ ▄▀█ █▄ █  █▀█▄█▄▄ ▀███ █▄█
+█▀▀█ ▀▀▄▄ ▀█▄ ██  ▀█ █▀█ ▄▀  ▀ ▀█▄█▀▀▀▄▄██ ▄   ▀▄█▄▄  █ █ █
+██▄▀▄▄█▄▀▀▄ ▀▀▄█ ▄█▄ ██ ▄▀███▀▄ ▀█ ██ ▄▄█▀█▀▀██ ▄ ▀█▀██▄ ▀█
+█ ▀▄▀▄ ▄▀ ▄▀▀█▀█▄█▀▀▀█ █▀▀▄██▄▄▀▀▀▀█▀█ █    ▀▀█▄█▄██▄█▄▄▄▄█
+█ ▀ ▀▀▄▄█▀▀█▄▄ ▄██ █   ▀██▀█▄  ▀█▄ ▄█▀▀▀█▀▄█ ▀▀▄ ▀▄ ▀▀ ▄  █
+███████▄▄  █ ▄▄ ▄▄▄▄ ▀█▀▄▄█ ▄▄▄  ▀▄█   ▀█▀██ █▄██ ▄▄▄ ███ █
+█ ▄▄▄▄▄ ██   ▄▄██▄ ▀█ ▀▀▀ █ █▄█    ▀▄▀ ▄   ▀▀█▄██ █▄█ ▀▀███
+█ █   █ █▀ ▄█▀▄▄▀██▀ ▄▄█ ▀ ▄ ▄  ▀ ▀▀▀██▄ █ █▄▄  ▄  ▄▄ ▄▄▀▄█
+█ █▄▄▄█ █ ▄▀▄▀ ▀  ▀▀▄▀ ▀█▀▄████▀█▀▀▀▀▄▀▀    ██ ▄▄▄▀ ▀▀███▀█
+█▄▄▄▄▄▄▄█▄█▄▄▄▄█▄█▄█▄█▄▄█▄▄██████▄██▄█▄█▄▄▄▄██▄██▄▄██▄█████
+ {"code":"2@HsBM3e1jl3ihaUCoapoKba5CL8aGffEZv28wqOGxqDMx0FXspk2EkUV8PHAT/WvPMwAkjdsdSTuoqUWL7cj688bVLf85pifjqQo=,9TLSecsFlsQqAG3vsRziW5rMl5hsVfzE1Hg4etIVbHQ=,dwoxOK4ZTRaxDCKdG2rS9rhSzDojD9Um0oV/fN5Sq3M=,QVnZvx6F89yNRf2FVjG9hheYewbPXJunkv1p4J9tCrw=,0"}
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessageEdit function
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking is logged...
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Auto close configured to 60s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:24:30.304Z notLogged
+
+
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStateChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStreamChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onIncomingCall function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onLiveLocation function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onReactionMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPollResponse function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[31merror[39m: 2025-08-22T11:24:36.067Z req.client.close is not a function - TypeError: req.client.close is not a function
+    at closeSession (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/sessionController.js:251:24)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 50s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 40s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 30s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 20s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 10s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 5s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 4s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 3s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 2s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 1s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 2)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀█▀ █▀█  ▀▄▄▄█   ▀ ▄▄  ▄██▄  ▄ ▄▄   ▀█▄ ██ ▄▄▄▄▄ █
+█ █   █ █▄▄ █▄█▄▄▄▄█ ███▄▄██▄██▀█▄█ █▄ █▄▄▄▀█▄▀▄ ██ █   █ █
+█ █▄▄▄█ █ ▄█▀ █▀███▄▀█▄▄▀▄  ▄▄▄  ▀█▀▄█▀ ▄▀▀ █▀ ▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█ █▄█ █ ▀ █▄▀ █ ▀▄█ █▄█ ▀▄█▄█ ▀▄█▄▀ █▄█ █ █▄▄▄▄▄▄▄█
+█  █▄▀▀▄ █ █  █▀█▄█▄▄█▄▄▀█▄▄ ▄▄▄██ ▄▄ ██▀▄▄█ █▄▄▄██▄▄▄▀▄▄██
+██▀▄▄  ▄▀▄ █ █▀██▄▀▄▄▄  ▀▀█ ▄▄▀▀ ▄█▄ ▄  ▀█▄█ ▀ █ █ ██▀▀█▀▄█
+█ ▄ ▀▄█▄█▄▄█▀█▄██▀█▄ █ ▀▄█▄█▄ █▀▄▄▀   ▄█  ▄▄    █▄ ▄█ █ ▄██
+█▀▀▄▄ ▀▄██▄▀ ▀▀▄██▀ ▄███▀█▄▄▀▄▄▄▄█ ▀  ▀▄▀█▀█  ▄█▄█ ▀  ██▄██
+█ ▄▄ █ ▄▀ █▀▄ ▄▄▄█ ▄▄▀ █ █▀    ▄▀ ▀█ ▄▀▀▄▀ ▄▀ ▄█▀█▄▀ ▀▄  ▄█
+█▀▀  ▀ ▄▀██▀ █▀▄▀ ▄██▀█▄  ▀▄ ██▄ ▀ ███▄█▀▄██ ▀█▄▀ ▀▄  █▄  █
+███ ▄█ ▄  ▀ ▄ ███ ▀  █▄▄▄ █ ▄▄█▄ █▄▄▀ ▄▄▄▄▄▄ ██▄▀█▄▄ ▄ ██▀█
+███▀██ ▄  ▄ ▀▄▀▀█ ▄ ▀ █▀▀▀▄█ ▀█▀ ▀▄    ▄▄  ▄█ ▀ ▄▄▄█ █▀█▄▄█
+█▄█▀▄██▄▄███ █ ▄ ▀  ██▄▄█▄█  ▄██▄▀▀   ██▄ ▄▄▄▄▄ █▄▀▄▄ ▀█▄██
+█▄▀ ▄ ▄▄▄ ▄█▀▄█▀▀ ▀▀▄▀█▄▄█  ▄▄▄  ▄▄█▄   █  █▀█▀█  ▄▄▄ ▄▄▄██
+█▀█▀▀ █▄█ ▀▄█ ▀▄▄█▄█▀▀██▄█  █▄█ ▀▄▄▄▄ █▀▄█ █▀ ███ █▄█  █▄██
+██▀ ▄ ▄▄ ▄ █▀▄▀▀ ▀█▄ █▀▄▄█▄ ▄  ▄█████ ▄▄▀▄█ ███ █  ▄▄ ▀▄▀▄█
+█▄▄ ▀▄█▄██ ▀▀▀█▄ █▀▄▄█ ▄▀█▀▀▄█▄▄ █ ▄█▄██▄▄██▄███   ▀█▄▄█▄██
+██▄▀▀ █▄█▀▀▄ █ ▄▄ ▄█ ▄▀▀█▀██ ▀▀▄█▄▀▄▄█ ▄  █ ▄▄██  ▀▄ █▄██▄█
+██▄▀███▄█ ▄▄ ██▄  █ ▀ ▄▄ ▄▄▀  ███ █▀▄▄ █▄ ███ █ ▀▄  ▄ ▄█▄ █
+██ ▀▀▄█▄▄▀▀▀▀██  ▄▀▀█ █▄▀▄▀  ▄▄ ▄▄▀██ ▀ █ █ ██▄█▀▀█▀██ █ ▄█
+█  ▀▄█ ▄█▄▄ ▀▀▀█▄▄ ▄▀▀█▀▀█ ▄▄█▀ ▄ ▀█  █ ▀▀▀█▀▄▄██▄██▄▄ █▄▄█
+██▄▄▀█ ▄▀▄▄▀█████▀█▄   █▄▀█  ▄▄ ▀ █ █ ▄█ ▄▀▀▀ ▄█▄█  ▄ ▄▄ ▄█
+██▄ ▄ █▄ ▄██▄  ▀▄█▄▄▄█ █▄▄ ▄█▄▀▄▄▀▄▄▄ █▄  ▄▄▄▀██▄▄▀██▄█▀▀▄█
+█ ▀ ▀▀▄▄ ██▀██▀ ▀▀▄▄▀▄  ▄▄ ▀ ▄▀ ▄ █▀▄▄█▄▀█  ████▄ ▀▄▄▄▄█▀▄█
+███████▄▄ █  ▄▄██ █ ▀▄ ▄▄▄█ ▄▄▄  ▄▀   ▀█▄▄▄▄█▄█ █ ▄▄▄ ▄█▀██
+█ ▄▄▄▄▄ █▄  █▀▀█▀ █▄▄▀▀▀▀▀  █▄█ ▀▄ ▀▄█▄█▄▀▄▄▄ ███ █▄█ ▄▄ ▀█
+█ █   █ █▀▄  ██ █▀▄ ▀  ▀▀ ▀ ▄   ▀ ██▄ ▄ ▄▀▀▄▄▄▄▄█   ▄ ██  █
+█ █▄▄▄█ █▀█ █▀▄███▀▀▄▄█▄█▀▄ ▄ █▀▄█▄▄▀█▀▄█▄  ▄▀█▀▄▄▀█ ▄███▄█
+█▄▄▄▄▄▄▄█▄██▄▄▄█▄██▄██▄▄▄█████▄▄▄▄███▄██▄▄██▄█▄█▄█████▄▄▄██
+ {"code":"2@uzqE7owLfA0NO24wasHSqmmS+RZUFST7eLN8reI9yqUz6KZ9rIBNmHZdFQD8O0TbWSoT/7EAlPj0GeFDl1LoaoMOMcMc0NZMyi8=,9TLSecsFlsQqAG3vsRziW5rMl5hsVfzE1Hg4etIVbHQ=,dwoxOK4ZTRaxDCKdG2rS9rhSzDojD9Um0oV/fN5Sq3M=,QVnZvx6F89yNRf2FVjG9hheYewbPXJunkv1p4J9tCrw=,0"}
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 0s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Closing the page
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking QRCode status...
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page Closed
+[32minfo[39m: 2025-08-22T11:25:30.530Z browserClose
+
+
+[33mwarn[39m:     [NERDWHATS_AMERICA:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:25:30.654Z qrReadError
+
+
+[31merror[39m:    [NERDWHATS_AMERICA:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:25:30.654Z Auto Close Called
+[31merror[39m: 2025-08-22T11:25:33.628Z req.client.sendText is not a function - TypeError: req.client.sendText is not a function
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:100:37)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[31merror[39m:    Unhandled Rejection: Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:794:10)
+    at ServerResponse.send (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:174:12)
+    at ServerResponse.json (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:278:15)
+    at returnError (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:33:83)
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:107:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Using browser folder './userDataDir/NERDWHATS_AMERICA'
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Initializing browser...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] checking headless...
+[32mhttp[39m:     [NERDWHATS_AMERICA:browser] headless option is active, browser hidden
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Initializing...
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Loading WhatsApp WEB
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page loaded
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] Injecting wapi.js
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] WhatsApp WEB loaded
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting page load
+[32minfo[39m:     [NERDWHATS_AMERICA:session] Session Unpaired
+[36mverbose[39m:  [NERDWHATS_AMERICA:client] wapi.js injected
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAnyMessage function
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking is logged...
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [NERDWHATS_AMERICA:client] WA-JS version: 3.18.0
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Auto close configured to 60s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:26:17.847Z notLogged
+
+
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAck function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onMessageEdit function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onNotificationMessage function
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄▀▀ █ ▀ █▀▀▄█▀█  ▀▄▀▄ ▄ ▄████ ▀█ ▄ ▀██ ▄▄▄▄▄ █
+█ █   █ █ ▀█▀█▄██ █▀█▀▀▄  █▀▀▀██▀▄▄ ▀ ▄ █▄▀▀▄▀█ █   █ █
+█ █▄▄▄█ █▄▄ ▄▄▄▀ ▀█  ▄▄▄█ ▄▄▄ ███▄ █▄█  █▄  ███ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀ █▄█▄█ ▀ ▀▄█▄▀ █▄█ █ █ █ ▀ ▀ █ ▀▄▀▄█▄▄▄▄▄▄▄█
+█▄ ▄ ██▄█ █ █▄█▄█  ▀ █▀ ▀▄ ▄    ▀█▀█ ▀▀▄▀ ▀ ▀▄ ██▄  █▄█
+█▀▄███▀▄█▀▄█ ▀██▀▄▀█ █▄▀ ▄██▀▀  ▀▄  ▀▀ ▀█ █ ▀▀▄ ▀█ ▄▄██
+█ ▀ ▀▀▀▄ ▀ █▄███▀█  ▀▀█▀█▀ ▀▀▀▄█ ▀▀█▄ ▄ ▀█▄▄█ ▄▄▄ █ ▄▄█
+█▀▄ ▄▄ ▄█▀ ▀▀█ █  █▀ ██▀█ ▀█▄▄  ▀▀▀▄▀██▄  ███▄ █▀ ▀█ ▄█
+█▀▀   █▄▀▀▀▄▄██▄▄▀▀█▄▄▄█▀▀██ ▄ ██ ▀▀ ███▄▀ █▄█  ▀█▀▀█▄█
+█▀ ▀▀▀▀▄▀ ▀██▄▀▄██ █ ▀▀███▀ ▄▀ █ █▄  ▄█▀▀▀██ ▀▀█ ▄  █▀█
+█▀█ ▄█ ▄ █    ▀▀█▄▄▀▀▄▄▄▄▄ ▀▀ ▀▀▀▀█▄ ▀ █▀ ▀▀▀███▄▀██ ▄█
+█▀▄██▄ ▄█▀██ █ ▀█▄█▀▀█ ██▄█▄▄▀ ▄█ ▀▄▀▀██▀▀ █▄█▀ █▄██▄▀█
+█▄▄ █ ▄▄▄ ▀   ▄  ▀▄▄▄  ▀  ▄▄▄ ██ █▀▄█▄▀▀████▀ ▄▄▄ █▄  █
+█▀ ▀█ █▄█     ▄▄█▀█▄▀▄▄▄  █▄█ █▄▄█▄█  ▄▄▀▄▄▄█ █▄█  █▀▄█
+█ ███▄ ▄ ▄██▄ ▄ ▀  ▀▄█ █    ▄  █▄ ▀ ████ █▀█ ▄▄▄ ▄▀▀▀▀█
+█▀▄ ▀ ▀▄▄▄█▀▀ ▀▀▀▀█▄  ▀█▀▄▀▄▀█  ▄▀▀█  █▄  █▄▄▄█▀▄█▀ ▀██
+█▀█▄▄  ▄▀█▄▀▄█ █ ▄▀█ ▄    ▀█▀█▄ ▀███ █▀▄▀▄▀▀▄▀▄▀█ ▀▀ ▄█
+█▀    █▄▄▀█▀▀▀▀█▄▀██ █ ▀  ▄▄ ▀▀▄  █▄ ▀▄▄█▄▀ █ ▄█▀▀▄▄▄██
+█▀▀█▄▀▀▄▄▄█▀▄▄▄▀ ▄▄▄  ████ █▀█▀▄▄▀▀█▄▄█ ▀██▄█▄ █▄█▀  ██
+█ ▀▀ ▄█▄█ █ ▀▀█ ▄▀  ▄█ █▀▀███▄▄▄█ █  ██▄█ ▄▄▄▀▄ ▄▀▀█▄▄█
+█▄▄▀▄▄ ▄▀ ▀█▄  █▀█▄▀▄▄ █ ▀ ▄▀ ██▄ ▀ █▀█▄ ▀ ▄▀ ▄▀█▄▄▀ ▄█
+█▄ ▀▄▄▄▄▀▀▄█▀██▀  ▄ ▀█ ▄▀█ ▀▀▄▀██▄ █  ██▀ ▀ ▀ █▀  ▀▀ ▀█
+████▄██▄█▀ ▀   ▄█▄ ▀▀█▄ ▀ ▄▄▄    █▀█ ▀ █  █▀▄ ▄▄▄ ▄█▀██
+█ ▄▄▄▄▄ ██  █▄▄▀▀▄█▄▄▀ ▀  █▄█  ▀ █ ▄█ ▄▄▄▀▀▄▄ █▄█ ██ ▀█
+█ █   █ █▀█ ▄ █▀▄██ ▀ ▀▀▀▄   ▄▄█ ▀▀▄ ▄  █▀▄▄▄  ▄▄ █▄▀██
+█ █▄▄▄█ █ ██ ▄ ▄▀▄ █▄▀  ▀▀▀ ▄ █  ▀▀▄▄█▄▀█   ▀▀█▄ █ █ ██
+█▄▄▄▄▄▄▄█▄█▄██▄██▄████████▄▄██▄▄█▄████▄▄█████▄██▄▄▄▄▄██
+ {"code":"2@6jQbjUrkqwEV3VatN5iezrxftzErMx0Tj+WrDkPGDfsm55fJ0ovnOAKeCw1OOdvk9/euPmzvVKTMQg==,T4eUuIv/PwrtLh5lJ4WWnOmjIYt9+xxEMUXHM+XmlHY=,KR6odcDDWS/YDILx56qkB5JJk0bf8YmetUCpguHfYF0=,gCuDrOphT3B6BR5+eleupR8knnX+g5luxlSg5SFjPVQ=,0"}
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStateChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onStreamChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onIncomingCall function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onLiveLocation function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onReactionMessage function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onPollResponse function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [NERDWHATS_AMERICA:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Current state: QR (CONNECTING)
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Using browser folder './userDataDir/NERDWHATS_AMERICA'
+[32minfo[39m:     [NERDWHATS_AMERICA:browser] Initializing browser...
+[31merror[39m:    [NERDWHATS_AMERICA:browser] Error no open browser
+[31merror[39m:    [NERDWHATS_AMERICA:browser] Failed to launch the browser process! undefined
+[26155:3201086:0822/165624.050915:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/userDataDir/NERDWHATS_AMERICA/SingletonLock: File exists (17)
+[26155:3201086:0822/165624.051087:ERROR:chrome/app/chrome_main_delegate.cc:529] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+[31merror[39m: 2025-08-22T11:26:24.056Z Failed to launch the browser process! undefined
+[26155:3201086:0822/165624.050915:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/userDataDir/NERDWHATS_AMERICA/SingletonLock: File exists (17)
+[26155:3201086:0822/165624.051087:ERROR:chrome/app/chrome_main_delegate.cc:529] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+ - Error: Failed to launch the browser process! undefined
+[26155:3201086:0822/165624.050915:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/userDataDir/NERDWHATS_AMERICA/SingletonLock: File exists (17)
+[26155:3201086:0822/165624.051087:ERROR:chrome/app/chrome_main_delegate.cc:529] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://pptr.dev/troubleshooting
+
+    at ChildProcess.onClose (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/@puppeteer/browsers/lib/cjs/launch.js:325:24)
+    at ChildProcess.emit (node:events:530:35)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 50s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 40s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 30s
+[32minfo[39m:     [TEST_SESSION:browser] Using browser folder './userDataDir/TEST_SESSION'
+[32minfo[39m:     [TEST_SESSION:browser] Initializing browser...
+[32mhttp[39m:     [TEST_SESSION:browser] checking headless...
+[32mhttp[39m:     [TEST_SESSION:browser] headless option is active, browser hidden
+[32minfo[39m:     [TEST_SESSION:client] Initializing...
+[36mverbose[39m:  [TEST_SESSION:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [TEST_SESSION:client] Loading WhatsApp WEB
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 20s
+[36mverbose[39m:  [TEST_SESSION:page] Page loaded
+[36mverbose[39m:  [TEST_SESSION:client] Injecting wapi.js
+[36mverbose[39m:  [TEST_SESSION:client] WhatsApp WEB loaded
+[32mhttp[39m:     [TEST_SESSION:client] Waiting page load
+[32minfo[39m:     [TEST_SESSION:session] Session Unpaired
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 10s
+[36mverbose[39m:  [TEST_SESSION:client] wapi.js injected
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessage function
+[32minfo[39m:     [TEST_SESSION:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄ █▄▄▀▀█▀▀  ▀█▀ ▄▄▀▄▄  ▄███▀▀▄█ █▄ ▄▄ ▄ ██ ▄▄▄▄▄ █
+█ █   █ █ █ ▄ ███▄▀ ▄█▄▄▀  ██▄▀ █▄▀▀ ▀██▄█ █ ▄▀▄ ██ █   █ █
+█ █▄▄▄█ █▄█ █▀▀▀▀▀▄▄ ▀ ▀ █▀ ▄▄▄ ▀▄▄▀▄▄ ▄▄███ ▀▄▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀▄▀ ▀ █▄█ ▀▄█ ▀▄█ █▄█ ▀ ▀ █ ▀ █▄█▄█ █ █ █▄▄▄▄▄▄▄█
+█▄▄ ▄▀▀▄█▄█▄███▀█▄▀█ ▄▀ ▀▀▀▄▄▄   █ ▄▀▀▄▄▄▄▀▀▀▀▀▄  ▄█▀▄▄ ▀▄█
+█▀█ ▀▄ ▄▄▀ ██▀ ▀▄  ██ ▄▄█ ▀▄▀█  █ █▄█▄ █ █▄▄▄▄  ██ ▀█  ▄▄ █
+███▄▀ █▄ ▄██▄█▄  ██▄  █▄█▄   ▀█▀█▀ █    ▄█▀█ █ ██▄ ▀██▀▄▀▀█
+█▄ ▄ ▀█▄████▀ ▄ ▀█▀▀ ▄ ▄▀  █▀▄███▀▀▄▀▀ ▄█   ▄▀ ▀▀▀ █▀ ▄▀▀▀█
+██▀▄▄▀█▄ ▄▄ ██▄   ▀▀▄█▄█▀▄▀▀▄▄ █ ▄▄▀▀▀▄▄██▀▄█  ▀ █▄▄▄█▀▄ ▄█
+█   ▄▀ ▄▄█▄█▄█▀▀▀██▀█ ▀▀ ▄  █▄█▄ ██ ▄ ▀▀▀██ █▄▀▀█▄▄▄ ▄██▄██
+█▄█▄██ ▄ ▀▄▄▀▀ ██ ▄▀██ ▄▀█  ▄  ▀█▀▄█▄█ █▄ ▀ ▄▀█▄▄ ▀▄▄▄ ▀ ▀█
+█▀▄  ▄▄▄▀▄▀█▄ ▀█▀▄██ ▄▀▄  █▀ █▀█ █▀▄▄███▀ ▄▀▄   ▄▀███ ▀▄█ █
+█ █▀▀  ▄█▀▄▀▄██▄▀▄  █ ▀██▄█▀▄▀ █▄▄▄█▄▄█▀▀██▄ ▀▀██▄ ▀██ █  █
+█▄▄ █ ▄▄▄ ▄ █ ▀▀  ▄▄▀▀█▄▄▀▀ ▄▄▄ █▄ █    █ ▄▀▄█▄██ ▄▄▄ █▀▀▀█
+█▀  ▄ █▄█ ▀▄ ▀▄   █▄ █▀▀▀▄█ █▄█   ▄▀▀██▄ ▀▀█▄  ▀▀ █▄█ ▀▄▄▄█
+█▄▀ █▄▄▄▄  ▄▄▀  ▄▄▀ █  ▀▄▄ ▄ ▄▄ ▀█▀ ▄   ▀▀▀▀█ ▄ █ ▄ ▄ ▄█▄██
+████ ▄▀▄▀ ▀ ▄████▄▀██▄█   █▀ █▀▀▀▀ ▄▄▀▀█▀ █▀██▄▄███▀▄▄▄█▄▀█
+█  ▀  ▀▄ ▄█▀▄▀█ ███▄▄▄ ▄ █▄ ▄█ █▀▀▀ ▀ ▀█▄█▀  ▄  ▄   ██ ▄▄ █
+█    ▄ ▄ ▀██▀█ ▄███ ▀██▀ ▄▄▀███  █▀█▀▄   ██▄▄█▀█▀▀▄▀ ▄██▄▄█
+█ ▀  ▀█▄▀  ▀█▄▀▀ ▄ ▀   ▄▄▀█▄ ▄▄▀ ▄▀▄▄▄▄ █▀▀ █▄▀▀▀ ██ █  █▄█
+█▄▄▀▄█ ▄ ▀ ▀█▄▀ ▀▀██ █▄▀ ▄▀   ▀▀█▄▄▀█▀▄█▄▀ ▄  ▀▀  ██   ██ █
+█▄▀▀▄ ▀▄▀▄█ █▄ ▀███▄  █ ████▀▄▄▄▀█ █▀█▀▀▄▀ ▀██▄█▀ ▄█ ▄██▀▀█
+█ ▀▄▀▀ ▄▄ ▀▀▀▄██▄▄▀▀ █ █▀▀▄███▀ ▄▀█▄▄▀▀▄ ▄█ █▀▄██▀█▀ █ ▀  █
+█ ▀ ▀▀▄▄▀▄█ ██ ▀ ▄▀▀██ █▀▄▀██▄ ▀ ▄ ▄██▄ █▀█ ▀▄▀▀  ▄▄█▄ ██ █
+███████▄▄▀█  █ ▄█▄█  ▀█▀██▀ ▄▄▄  █▄█▄▄ ▀██▄▄ █▀▄▀ ▄▄▄ █ ▄▄█
+█ ▄▄▄▄▄ ██ ▄▀█▀█▄▄▀ █▄ ▀▄▄█ █▄█ ▄▄███▀▀▄▀▀█ ▄▄█▀█ █▄█ █▀▄██
+█ █   █ █▀▀▀ ▀▀ ▀█▄▀ ▄ █ ▀   ▄   ▄▀▀▀▀██▄▀▀█▄ ▀▀█  ▄  ▀▄ ▄█
+█ █▄▄▄█ █ ▄█▄  ▀  █▀▄▀▀██▀██▀▀█▀█▀   ▄█▄▀▀▄██▄█▀  ▀ █▀█▄█▀█
+█▄▄▄▄▄▄▄█▄█▄▄▄█▄▄███▄▄▄▄████▄▄███▄██▄█▄██▄▄███▄▄█▄▄▄▄▄█▄███
+ {"code":"2@6VXPKihtdDucKNF+b1j4i+YslwWL2rXA4pKnp8CGy343pKdqxTc7cU2qAr758ErD/bA7TJ8H5FPLAyYwkDK+wH9hF64eEmqLwZA=,+KtieWZf1Dk3gEvIWOnvB6zkL9/RrE/2WVZl6yYFbg8=,ulRkCWNLapep4DcfdERJKeDf2D9g97wBKjbFaKF+TEg=,c4eK1IsIjy7SWwDcjetJeTH5xIbAwDhVu0qUF4+HJmM=,1"}
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAnyMessage function
+[32minfo[39m:     [TEST_SESSION:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [TEST_SESSION:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAck function
+[32mhttp[39m:     [TEST_SESSION:client] Checking is logged...
+[32minfo[39m:     [TEST_SESSION:client] Auto close configured to 60s
+[32mhttp[39m:     [TEST_SESSION:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:27:08.144Z notLogged
+
+
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessageEdit function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStateChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStreamChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onIncomingCall function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onLiveLocation function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onReactionMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPollResponse function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [TEST_SESSION:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [TEST_SESSION:client] Current state: QR (CONNECTING)
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 5s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 4s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 3s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 2s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 1s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Auto close remain: 0s
+[32minfo[39m:     [NERDWHATS_AMERICA:client] Closing the page
+[36mverbose[39m:  [NERDWHATS_AMERICA:page] Page Closed
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 50s
+[32mhttp[39m:     [NERDWHATS_AMERICA:client] Checking QRCode status...
+[32minfo[39m: 2025-08-22T11:27:18.417Z browserClose
+
+
+[33mwarn[39m:     [NERDWHATS_AMERICA:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:27:18.434Z qrReadError
+
+
+[31merror[39m:    [NERDWHATS_AMERICA:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:27:18.435Z Auto Close Called
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 40s
+[31merror[39m: 2025-08-22T11:27:30.384Z req.client.sendText is not a function - TypeError: req.client.sendText is not a function
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:100:37)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[31merror[39m:    Unhandled Rejection: Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:794:10)
+    at ServerResponse.send (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:174:12)
+    at ServerResponse.json (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:278:15)
+    at returnError (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:33:83)
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:107:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 30s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 20s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 10s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 5s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 4s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 3s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 2s
+[32minfo[39m:     [TEST_SESSION:client] Waiting for QRCode Scan (Attempt 2)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▀█ ▄▄▀▄ ▄▀▀   ▄▄▄▄▄▀▀  ▄    ▄▄▄▀▀  ▄▀█▄ ██ ▄▄▄▄▄ █
+█ █   █ █▄█ ▀█ █▄▄▄█ █▄▄▄▄███▄▄█▄▄▀▀▄█ ██▄█  ▄▀▄ ██ █   █ █
+█ █▄▄▄█ █ ▀▄▄▄ █████▀█▄█▀▄  ▄▄▄    █ █▀  ▄▄▄ ▄ ▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█ ▀ ▀▄▀▄▀ █ ▀ ▀▄▀▄█ █▄█ ▀▄█▄█ ▀▄▀ █▄█▄▀▄█ █▄▄▄▄▄▄▄█
+█  ▀▄█▀▄ ▀▄▀▀▄ ▀█▄▄ █▄▀ ▄▄▄▄▄▄▄▄██ ▄▄▄▀▄▄▄▄▄▄▀▀▄█▄█▄▄▄▀▄▄██
+█ ▄▄█  ▄▀▄ ▄▀ ▀█ ▄▀▄▄▄  ▄▀█▀██▀▀▄▄█▄▄███▄▀█▀█   ▄▄▀█ ▀▀██▄█
+███████▄▄▄▀ ▄█▄██ █▄ █ ▀█▄▀▄▄ █▀█▄▄   ▀█▀  ▄  ▀ ██ ▄ ▄█▄▀▄█
+█▀██ ▀ ▄▀▄██▄█▀ ▀██ █▄ ▄▄███ ▄ ▄ ▀▄▀  █▀▀  █▀▀ ▀  ██▀▀▄▄▄▀█
+█   ██▄▄▀  ▄▄▄█▄▄▄▄ ▄ ▄▀▄█ █   █▀  █▄▄█ ▄▀███▄██▀▄█  ▀▀██ █
+██▀  ▄▄▄▄ ▀ ▄█▀▄ ▀█▀ █▄▄▀█ █ ▀██   █ ▄▀▄ ▄█▀█ █▄█▄ ▀█▀██  █
+██▄▄█▄▄▄█▀▄▄▀▄███ ▀▄ █ ▄▄ █ ▄ █▄▀█▄█▀▄██  ▄█ ██▄▀███▄▄█▄█▀█
+█ █▄▄█▄▄  ▄▄█ ▀██ ▄▄▀ █ ▀▀▄█▄▀ ▄ ▀█ ▄█▄▀███ ██▄▄█ ▄▀▀▄ █▄▄█
+█ █▄▄ ▀▄▀▄▀ █  ▀▄▀  ██▄ █▄█ ▀▄ █▄▀▀ ▄▄█▄▄ █▄ ▄▄ ██ ▄   █ ██
+█▀▀ █ ▄▄▄  ▄▀  ▄  ▀▀▄▀█▄▀▄▀ ▄▄▄  ▄▄███▀ █ █ ▀█ ██ ▄▄▄ ▄▄▄▀█
+█ ▀ █ █▄█ █▀▀ ▄ ▄▄▄█▀▀██ █▄ █▄█ ▀▄█▄ ▄▄ ▄█ ██▄▄█▄ █▄█ ▄ █ █
+█ ▀█▀▄ ▄  █▀▄▀ █▀▀▀████ ▄▄▀ ▄ ▄ ▀ ▄█ ▄█   █▀███▄     ▄▀▄▄ █
+██▀▄█▄▄▄█▄▀ ▀  ██▄▄  ▄  ▄▄ ▀▄█▄▄▄▀ ▄█ █▄▄ ██▄▀ ▄ ▄ ▀▄█▀▀▀██
+█▀▀ █▄ ▄▄█▀██ ▄▄▄█▄███▄  ▀█▄ █▀▄▄██▄█▄ ▀▀█ ▀ ▀▄▄▄▀▀▄▀▀▀██ █
+█▀ ██▀ ▄ ▄  █  ▀  █ ▀  ▄ ▄▄▄  ▀  ▄▄ ▄▄ █▄ █▄ ▄▄ ▀▀▄▄█▀███ █
+██▄  ▀ ▄▄ ▄▄▄ █▀ ▄█▄█  ▄▀▄ ▄ ▄█▄██▀▄▀ ▀ █▀▄█▀▄▀▀▄█ █ ███ ▄█
+████ █▄▄▀█ ██▀▄███▄▄▀▀ █▀█ ▄▄▄  ▄  █▄ █▀ █▀█▀▄██▀▀██▄▄▀▄▄▄█
+█▄▀▄▀ ▄▄▀▀██▄▄▄█  █▄ █ ████ ▄▀▄▄▀ ▀ ▀█▀ ▀▄ ▀█ █ ██▄ █▀██▀▄█
+██▄█▀▄▄▄▀▄▄▀▄▀▄▄▄▄▄▄██ █▄▄ ▄██▄█▀▀▄▄▀▄▄█ ▄▄▄ ▀█▄  ███▄  █ █
+█ ▀ ▀▀▄▄ ▄▀▄▄▄▀█▄ ▀▄▄▀▄█ █▀█▀ ▀ ▀ █▀  █████▄ ▄██▀ █ ▄▀▀▄▄▄█
+███████▄█  █ █ ▀█▀ ▄██  ██▀ ▄▄▄   ▀ █ ▀▄ ▄██ ▄▄▀█ ▄▄▄ █ ▄██
+█ ▄▄▄▄▄ █▄ ▄▄ ▄█ █▄█▄▄ ▀▀▄  █▄█ █ ███ ██▄ ▀▄▀ ▄▀  █▄█  ▄ ▀█
+█ █   █ █▀███  ▄█▀█ ▀ ▄▀▀ ▀▄▄   █▄██▄ ▄▀ ▀ ▄█▄██▄   ▄▄ █▀ █
+█ █▄▄▄█ █▀▄▄▀▄▄ ███▀▄▄▄ █▀█ ▀ █▀▄███▀▄█▀█▄▄█▄  ▄  ▀█▄▄█▄█▄█
+█▄▄▄▄▄▄▄█▄██▄▄█▄▄█▄▄█▄▄▄▄▄▄██▄▄▄▄▄███▄███▄█▄▄█▄▄▄██▄▄█▄█▄██
+ {"code":"2@VOXzloihXh1DGiLh9/hByBcNHMruLGevqOqx0sbP1uWHVqoB1TqeG/7Ggh1CeCvFACTh8MHEuqT7aXM7ykCkb/rVSGbMJlG3DaM=,+KtieWZf1Dk3gEvIWOnvB6zkL9/RrE/2WVZl6yYFbg8=,ulRkCWNLapep4DcfdERJKeDf2D9g97wBKjbFaKF+TEg=,c4eK1IsIjy7SWwDcjetJeTH5xIbAwDhVu0qUF4+HJmM=,1"}
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 1s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 0s
+[32minfo[39m:     [TEST_SESSION:client] Closing the page
+[36mverbose[39m:  [TEST_SESSION:page] Page Closed
+[32minfo[39m: 2025-08-22T11:28:08.253Z browserClose
+
+
+[32mhttp[39m:     [TEST_SESSION:client] Checking QRCode status...
+[33mwarn[39m:     [TEST_SESSION:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:28:08.518Z qrReadError
+
+
+[31merror[39m:    [TEST_SESSION:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:28:08.519Z Auto Close Called
+[32minfo[39m:     [TEST_SESSION:browser] Using browser folder './userDataDir/TEST_SESSION'
+[32minfo[39m:     [TEST_SESSION:browser] Initializing browser...
+[32mhttp[39m:     [TEST_SESSION:browser] checking headless...
+[32mhttp[39m:     [TEST_SESSION:browser] headless option is active, browser hidden
+[32minfo[39m:     [TEST_SESSION:client] Initializing...
+[36mverbose[39m:  [TEST_SESSION:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [TEST_SESSION:client] Loading WhatsApp WEB
+[36mverbose[39m:  [TEST_SESSION:page] Page loaded
+[36mverbose[39m:  [TEST_SESSION:client] Injecting wapi.js
+[36mverbose[39m:  [TEST_SESSION:client] WhatsApp WEB loaded
+[32mhttp[39m:     [TEST_SESSION:client] Waiting page load
+[32minfo[39m:     [TEST_SESSION:session] Session Unpaired
+[36mverbose[39m:  [TEST_SESSION:client] wapi.js injected
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAnyMessage function
+[32minfo[39m:     [TEST_SESSION:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [TEST_SESSION:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAck function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessageEdit function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStateChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStreamChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onIncomingCall function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onLiveLocation function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onReactionMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPollResponse function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [TEST_SESSION:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [TEST_SESSION:client] Current state: QR (CONNECTING)
+[32mhttp[39m:     [TEST_SESSION:client] Checking is logged...
+[32minfo[39m:     [TEST_SESSION:client] Auto close configured to 60s
+[32mhttp[39m:     [TEST_SESSION:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:30:58.829Z notLogged
+
+
+[34mdebug[39m:    [TEST_SESSION:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [TEST_SESSION:client] Current state: QR (CONNECTING)
+[32minfo[39m:     [TEST_SESSION:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄▀▀███▄▀▀▄█▄█ ▄ ▄ █▄█ ▄▀ ▀▀█▀ ▀▀█▄ █  ▄ ██ ▄▄▄▄▄ █
+█ █   █ █ ▄█▀█▀▄▄▄▀ █▄▀▄▀  █▄██▀█▄ ▄  ▄ █▄▄█▀█▀▄ ██ █   █ █
+█ █▄▄▄█ █▄█ ▄▀█▄▀▀▄  ▀▀▄ █▀ ▄▄▄ ▄▀▀█▄▀  ▄▀▀▀▀▄▄▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀▄▀ ▀ █▄█▄▀▄▀▄▀▄█ █▄█ ▀ ▀ █ █ ▀ ▀▄▀ ▀▄█ █▄▄▄▄▄▄▄█
+█ ▄ ▄▀█▄▀▄▀▄▀█▀▀█▄▀█ ▄ ▄▀ ▀ ▄▄▄  █ ▄▀█▄█ ▄▄▀█▀█▄▄  ██▄▄ █▄█
+█▄▀▀██ ▄▀▄▀▄ ▄ ▀ █ ██ ▄▄▀ ███▄▀ █▄▀   ▄█▀▄█▄█ ▀▀█ █ ▀█ ▄▄▄█
+█ ▄  ▀ ▄ ████▄▄  ▄█▄ ▀█▄█▄▄█▀██▀ ▀ █▀▄▀ ▀█▄▄█▀▄▄ █▀ ▀██▄ ▄█
+█▀▄▄▄ █▄▄▀██▀ ▄ ▀▄▄██▄ █ ▀ █▀██▀ ▀▄▄█ █▀▄▄▄ █▄▄█  █▄▄▄▀▀▄▀█
+█▄ ▄▄▀▄▄▄█▀ ▄▀▄▄  ▀▀██ ▀▀██▄▄▄ ▄█ ▄ ██▀█▄▀█▄▄▄▄▀▀▄██ █▄ ▀▀█
+█▀█▄▄█ ▄▄█   █▀▀▀▄ █  ▀ ▄▄ ▀▀ ▄ █▀█▄▄▀▄▄▄  █▀ ▀ ▄█▀▀▄ ▀▄▄██
+██▄▄▄██▄▄█▀▄▄  ██ ▀███  ▀█ ▀▄▄ ▀▀▀▀▄██ █▄ █ ███▄▄ ▀█▄▄▄▄  █
+█ █▀▄ ▀▄▀█▄▄ ▄▀▄▀▄ ▄ ▄    █▀ ▀█▀ █ ▄█ ▄▄▀▄▀▄▀▀▄▄ █  ▄▀ ██ █
+█▄█▄ ▄▀▄▀▄▀█ █ ▀ ██ █ ▀██▄████▄▄▄▄▄█▄  ▀ ▀█▄ ▀█▄█▄▀ ▀▀▀▄▄▄█
+█▀▄█▄ ▄▄▄ █▀█ █▄▄█▄▄▀▀█▄▄ █ ▄▄▄ ▀  ▀▄ ▄▄▄▄▀ ▄▀ █▀ ▄▄▄ ▀▀█▀█
+█▄ █▀ █▄█  █▄▄▀█▄ █▄█▄▀▀ ██ █▄█  ▄▀ ▀█▄▄ █ █▄▄  █ █▄█ █▄▄▄█
+█▄ ██▄ ▄▄  ▄▄▄ ██▀█  ▀ ▀▄█▄ ▄  ▄▀█▀▀▀▀   █ ▄ ▄ █▄ ▄ ▄ ▄▄▄▀█
+█▀▄█ ▄█▄▄▀██ ▀ ██▄▀██▄ ▄▀▀██ █▀▀▄▀ ▄▄█▀█▄  ▀ ▀▄▄█  ██▄▀▀▀▄█
+██▄██▀ ▄ ▀▀▀▀▀▀▄▄  ▀▀ ▀▀ ▀▄▀██ █ ▄▀ ▄▄▄▄██▀█▄ ▀    ▄ ▀█▄ ▄█
+█▀▀ █▀█▄█ ▀█ ▀█▀███ ▀██▀ ▄█ ███  ▀ █    ▄█▄▄▄▀▀██ █▄ █ ▀▄▄█
+██  █ █▄▀███ ▀▀█ ▄▀█   ▄▄▀█▄ ▄▄█▀▄ ▄▄█ █▄▀ ▄█▄  ▀ ██ █▀ █▄█
+█▀▀▀▄▄▄▄█ ▀▀██▄█▀▀▀▀ █▄██▄▀ ▀▀▄▄█▄█▀ ▀▄█ █ █ ▄ ▀ ▄▀▀  ▄▄█ █
+█▀▄█ ▄▄▄▀▀▀██ ▄█▄██▄▄▄█  ▀██▀▀  ▀▀▄▀▀▄▀ ▀▀▀█▄ ▄███▄▀ ▄▄▄▄▀█
+████▀█ ▄▄ ▀▀▄▀ ▄██▀▀ █ █▀▀███▄▀▄▀█ ▄▄██▄ ▄▀▀█▀██▀ ▄▀██▄██▀█
+█ ▀ ▀▀▄▄█▄█▄ █  ▀▀ ███▄▄█▄▄ ▀▄█▀   ▄  ▄█ █▄▄█ ▀▀▀   ▀█▀█▄ █
+███████▄▄ █▄  ▀ ▀██ ▀▀▀████ ▄▄▄ ▄█ █▄▄  ▀▀ ██▀ █▀ ▄▄▄ ▀▄███
+█ ▄▄▄▄▄ ██▀█▀█ █ ▄▄▀█▀▀█▀ █ █▄█ ▄█ ▀█▀▀▀▀   ▄▀▄▄▀ █▄█ █▀█▀█
+█ █   █ █▀▄ ▀█▄▄▀█▀▀ ▄▀█ ▀ ▄▄▄  ▄▄█ ▀█▄█ ███▄ ▀▀█ ▄▄▄ █ ▀▄█
+█ █▄▄▄█ █ ▄ ██▄▀  █ ▄▀  █▀▄▀▀██▀█▀▀ █  ▄ █ ▀▄▄██▄▄▀ ▀▀███▀█
+█▄▄▄▄▄▄▄█▄█▄▄▄██▄▄▄█▄▄▄▄████▄▄███▄█████▄▄▄████▄███▄█▄▄▄▄███
+ {"code":"2@qWEEuZLqw63BOlxPQtPcl+aFQw1FN8tZY1MOO2Seh9nZb6lEXlSNYH7nvs11SGwblZdaILkAJBk6K55dP79Bs1S3sXUZ5WQzlNw=,rf36MXnHYxByCGED/ah6ECVl34ti0kClZ8706unqFC4=,uTRMl6r5u4sUzhWOzIH404Z5PqP9KmEpuLdK3OmMTkk=,i93sPGMEzTvmHJjsKRJAfwtK9ClAbQ4lhWw8p5go3/k=,0"}
+[31merror[39m: 2025-08-22T11:31:05.698Z req.client.sendText is not a function - TypeError: req.client.sendText is not a function
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:100:37)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[31merror[39m:    Unhandled Rejection: Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client
+    at ServerResponse.setHeader (node:_http_outgoing:700:11)
+    at ServerResponse.header (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:794:10)
+    at ServerResponse.send (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:174:12)
+    at ServerResponse.json (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/response.js:278:15)
+    at returnError (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:33:83)
+    at sendMessage (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/messageController.js:107:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at statusConnection (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/statusConnection.js:70:5)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 50s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 40s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 30s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 20s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 10s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 5s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 4s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 3s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 2s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 1s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 0s
+[32minfo[39m:     [TEST_SESSION:client] Closing the page
+[32mhttp[39m:     [TEST_SESSION:client] Checking QRCode status...
+[36mverbose[39m:  [TEST_SESSION:page] Page Closed
+[32minfo[39m: 2025-08-22T11:31:59.710Z browserClose
+
+
+[33mwarn[39m:     [TEST_SESSION:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:32:00.021Z qrReadError
+
+
+[31merror[39m:    [TEST_SESSION:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:32:00.026Z Auto Close Called
+[31merror[39m: 2025-08-22T11:44:28.775Z req.client.close is not a function - TypeError: req.client.close is not a function
+    at closeSession (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/controller/sessionController.js:251:24)
+    at Layer.handle [as handle_request] (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/node_modules/express/lib/router/route.js:149:13)
+    at /Users/silarsharief/Desktop/arcticmonkeys/wppconnect-server/dist/middleware/auth.js:75:11
+[32minfo[39m:     [TEST_SESSION:browser] Using browser folder './userDataDir/TEST_SESSION'
+[32minfo[39m:     [TEST_SESSION:browser] Initializing browser...
+[32mhttp[39m:     [TEST_SESSION:browser] checking headless...
+[32mhttp[39m:     [TEST_SESSION:browser] headless option is active, browser hidden
+[32minfo[39m:     [TEST_SESSION:client] Initializing...
+[36mverbose[39m:  [TEST_SESSION:client] Setting WhatsApp WEB version to 2.3000.10243x
+[36mverbose[39m:  [TEST_SESSION:client] Loading WhatsApp WEB
+[36mverbose[39m:  [TEST_SESSION:page] Page loaded
+[36mverbose[39m:  [TEST_SESSION:client] Injecting wapi.js
+[36mverbose[39m:  [TEST_SESSION:client] WhatsApp WEB loaded
+[32mhttp[39m:     [TEST_SESSION:client] Waiting page load
+[32minfo[39m:     [TEST_SESSION:session] Session Unpaired
+[36mverbose[39m:  [TEST_SESSION:client] wapi.js injected
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAnyMessage function
+[32minfo[39m:     [TEST_SESSION:client] WhatsApp WEB version: 2.3000.1024390760
+[32minfo[39m:     [TEST_SESSION:client] WA-JS version: 3.18.0
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAck function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onMessageEdit function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onNotificationMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onParticipantsChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStateChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onStreamChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onIncomingCall function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onInterfaceChange function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPresenceChanged function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onLiveLocation function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onAddedToGroup function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onRevokedMessage function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onReactionMessage function
+[32mhttp[39m:     [TEST_SESSION:client] Checking is logged...
+[32minfo[39m:     [TEST_SESSION:client] Auto close configured to 60s
+[32mhttp[39m:     [TEST_SESSION:client] Waiting for QRCode Scan...
+[32minfo[39m: 2025-08-22T11:44:45.205Z notLogged
+
+
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onPollResponse function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onUpdateLabel function
+[34mdebug[39m:    [TEST_SESSION:client] Exposing onOrderStatusUpdate function
+[34mdebug[39m:    [TEST_SESSION:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [TEST_SESSION:client] Current state: QR (CONNECTING)
+[34mdebug[39m:    [TEST_SESSION:client] Emitting onInterfaceChange event (1 registered)
+[32mhttp[39m:     [TEST_SESSION:client] Current state: QR (CONNECTING)
+[32minfo[39m:     [TEST_SESSION:client] Waiting for QRCode Scan (Attempt 1)...:
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█ ▄▄▄▄▄ █▄█▄ ▄ ▄█▀▀▀▄██▄▄  █▀▄    ██▀  █▄▄ ▄▄▀ ▄ ██ ▄▄▄▄▄ █
+█ █   █ █ ▄█▄█ █▄▄ ▀██▄█▀  ███ █ ▄██ ▀▄▄██▀█ █▀▄ ██ █   █ █
+█ █▄▄▄█ █▄  ▄▄▀█▀▀█▀ ▀ █ █▀ ▄▄▄  ▄▄█ ▄ ▄ ▀█▀▄▄▄▀▄██ █▄▄▄█ █
+█▄▄▄▄▄▄▄█▄▀ ▀ ▀ █▄▀▄▀▄▀▄▀▄█ █▄█ ▀ ▀ █ █▄▀▄█▄▀▄█▄█ █▄▄▄▄▄▄▄█
+█▄▄ ▄▀▀▄█ ▀▀▄▀ ▀█▄▀█ █ ▄▀▀▀ ▄    █ ▄▀█ ▄▄▄▀  █▄▄▀▀ █▀▄▄ █▄█
+██▄▄▀█▄▄███  ▄ ▀▄  ██ ▄▄ █▄███  █ █▄▀██▄█ ██▄▀▀▀▀██ ▄█ ▄▄▄█
+█▄██▄█ ▄  ▀▀█▀▄  ██▄▄ █▄▄▄▄▀▀██▀▀█▀█▄ ▀ ▀▀▄█▄▀█▄█▄  █▀▀ █▄█
+██▀ ▄ ▀▄██  ▄  ▀▄▀█ ▀▄█▄██▀█ ▄▀▀ ██▀█ ▄▀█ ██   ▀ ▀ ▄ ▄ ▀▀▀█
+█▄▄██ █▄█▀ ▄▀ ▄ ▄ ▀▀▄▄▀█ ▄▀▄▄▄▀█  ▄▀█▀██▄▀ █▀▄█  ██▄▄▀▄ ▄ █
+█  █ ▄ ▄▀▄█  █▀▀  █ █▀▄█▀█  █▄▄██ █ █ ▀▄▄  ▀ ▀  ▄▀▀▄▄▄▄█▀▀█
+██▀▄ ▀ ▄ ▄▄▀ █ ██ ▄████ ▀█ ▀    ██ ██▀▀█   ▀█▀▀▄▄ ▀█  ▀█▀▀█
+█▄  █▄█▄▀ █▄ ▀█▄▀▄ ▀ ▄▄   █▀ █▄ ▀█ ▄  ▀ █ █▀▀▀  █▀█▄█ ▀██ █
+█▀██▄██▄ █ ▄▄█   █▄▄█ ▄▀▄▄███▀ ▄▄▄▄█▄▄▀ ████ ▀ █▄█ ▀██▀▄▄▄█
+█ █▄  ▄▄▄ ▄ ▀▄▄ ▀█▄▄▀▀█▄▄▀  ▄▄▄ ▀  █▄█ ▀ ▄█▄  ███ ▄▄▄ ▀▀███
+█▄    █▄█ █▄ ██▄▀▀█▄ █▀▀▀▄█ █▄█ █    ▀█▄ ▀▀▄  ▀ ▀ █▄█   ▄▀█
+█ ▀█▀ ▄▄▄     ▀ ▀▀▄ █ ▄█ ▄  ▄▄▄ ▄█▀ ▄ ▀  █ ▀▄██▀█  ▄▄▄█▄▀██
+█▄  █ ▀▄ ▀▄ ▀   ██▄▀█▄  ▀ █ ██▀▀▀█ ▄▀▀▀█▄▄ ▀▀█▄██ ▄ █▄▀██▄█
+█▀███▄█▄█ ▀██  ▀▀▀▄▄█▄ █▀ ▀█▀▀ █▄▄█ ▀▀█████▄ ▄  ▀██ ▀▄ ▄▄ █
+█▀▀▄█▀▀▄█▀▄▀█▀▀▄██ ▄▀███ ▄█ ████▄▀▀▄▀ ▀ ▀█▄█▄▀ █▀▀██ ▄██▄██
+█  ▄█ ▀▄ ▀█ █▄   ▄██  █▀▄▀█▀ ▄▄▀▀▄ ▄▀▀  █  ██▀▀▄▄▄ ▀▄▀  █▄█
+█  █▀▄▀▄▄▀▄█▀▀ █▀▀██ █▄▀▀█▀   ▀ █▄█▀▀▀██▀█▀▄ ▄▀   █▀▀ █ ▀ █
+█▀▄█▀▄▀▄██▄▄▄ ▀ █ █▄█▀█ ▄███▀▄█ ▀█▄█▄  █▀▀ ▄█▀██▀  █   ▄ ▀█
+█▄▀█▄  ▄█▄ █  ▀▀██▀▀ ▄ █ ▀██▄█▀███▄▄▄█▄█▀ ▀ ▀▀██▀▄█▀ █ ▄▄▄█
+█ ▀ ▀▀▄▄▀█▄█▀█▀█  ▀█ ██▄ ▄▄█▀▀▀█  ▀▄  ▄▀█ ▄▀ █ ▀▄ █ ▄▄ ▄  █
+███████▄█ ▄█▄▀▀█ ▄▄ ▀ ▀▀█▄  ▄▄▄  █ █ ▄▄▀█▀▄▄ ▀▀▄█ ▄▄▄ ██ ▄█
+█ ▄▄▄▄▄ ██▀█ ▀█▄▀█▄▀█▀ ▀▀▀█ █▄█ █ ▀▄▀█▀ ▀█▄ ███▀▄ █▄█ ▀ ▀██
+█ █   █ █▀▄ ▀▄██▀██▀ ▄ ▀ ▀   ▄  ▄ ▄  ██▄ █▀█  ▀▀▄▄  ▄▄▄▄ ▄█
+█ █▄▄▄█ █ ▄▀▄▄▄▀  ▄█▄▀ ██▀▀ █▀█▀▄ ▀ ▀██▀█ █▄▀  █▄▄▀▀█████▀█
+█▄▄▄▄▄▄▄█▄▄▄█▄▄▄█▄▄██▄█▄▄▄███████▄██▄██▄▄▄▄████▄██▄████▄███
+ {"code":"2@i8nFmKsYeG6RZDJUCKrOAjefLl9286YcqolXAeyJteoYbdObkq0jyd0VhwErdn6uwE9lNk0DEv7LuJ+weEd1HyyzAXrzem0u2HM=,OejWgo4rsaOOfQxSP7NSb79ShDgmOLnO7kNfnjOj8GY=,4LOFxsiSQJ1CHMFlJw+Yk3S4w37i3WvGsD9wQTML+A0=,H3RMKBCA3yliMGrohDb1M/ADbTPim6ZoUg4IZJNSGUw=,0"}
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 50s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 40s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 30s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 20s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 10s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 5s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 4s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 3s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 2s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 1s
+[32mhttp[39m:     [TEST_SESSION:client] Auto close remain: 0s
+[32minfo[39m:     [TEST_SESSION:client] Closing the page
+[32mhttp[39m:     [TEST_SESSION:client] Checking QRCode status...
+[36mverbose[39m:  [TEST_SESSION:page] Page Closed
+[32minfo[39m: 2025-08-22T11:45:45.435Z browserClose
+
+
+[33mwarn[39m:     [TEST_SESSION:client] Failed to authenticate
+[32minfo[39m: 2025-08-22T11:45:45.560Z qrReadError
+
+
+[31merror[39m:    [TEST_SESSION:client] Auto Close Called
+[31merror[39m: 2025-08-22T11:45:45.561Z Auto Close Called
